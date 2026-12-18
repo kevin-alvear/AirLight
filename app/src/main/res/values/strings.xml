@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Air Light</string>
+    <string name="subtitle">Linterna por gesto</string>
+    <string name="estado_apagada">APAGADA</string>
+    <string name="estado_encendida">ENCENDIDA</string>
+    <string name="sin_linterna">Sin linterna</string>
+    <string name="sin_flash">Este dispositivo no tiene flash</string>
+    <string name="sin_sensores">Este dispositivo no tiene sensores disponibles</string>
+    <string name="hint_inicial">Pasa la mano sobre el sensor\nO sacude el teléfono</string>
+    <string name="hint_cuenta_regresiva">Se apagará sola en %1$ds si no te mueves\nPasa la mano o sacude para apagar</string>
+    <string name="movimiento_format">Movimiento: %1$.1f m/s²</string>
+</resources>
